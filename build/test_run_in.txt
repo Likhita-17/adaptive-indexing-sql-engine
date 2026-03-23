@@ -1,0 +1,4 @@
+CREATE TABLE t_drop_persist_20260323 (id int, name string)
+INSERT INTO t_drop_persist_20260323 VALUES (1, alice)
+SELECT * FROM t_drop_persist_20260323
+SHOW TABLES

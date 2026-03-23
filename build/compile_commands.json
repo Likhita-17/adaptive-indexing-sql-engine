@@ -1,0 +1,50 @@
+[
+{
+  "directory": "E:/C++ MINI SQL ENGINE/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe  @CMakeFiles/engine.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\engine.dir\\src\\main.cpp.obj -c \"E:\\C++ MINI SQL ENGINE\\src\\main.cpp\"",
+  "file": "E:/C++ MINI SQL ENGINE/src/main.cpp",
+  "output": "CMakeFiles/engine.dir/src/main.cpp.obj"
+},
+{
+  "directory": "E:/C++ MINI SQL ENGINE/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe  @CMakeFiles/engine.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\engine.dir\\src\\query_parser.cpp.obj -c \"E:\\C++ MINI SQL ENGINE\\src\\query_parser.cpp\"",
+  "file": "E:/C++ MINI SQL ENGINE/src/query_parser.cpp",
+  "output": "CMakeFiles/engine.dir/src/query_parser.cpp.obj"
+},
+{
+  "directory": "E:/C++ MINI SQL ENGINE/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe  @CMakeFiles/engine.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\engine.dir\\src\\working_set_tracker.cpp.obj -c \"E:\\C++ MINI SQL ENGINE\\src\\working_set_tracker.cpp\"",
+  "file": "E:/C++ MINI SQL ENGINE/src/working_set_tracker.cpp",
+  "output": "CMakeFiles/engine.dir/src/working_set_tracker.cpp.obj"
+},
+{
+  "directory": "E:/C++ MINI SQL ENGINE/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe  @CMakeFiles/engine.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\engine.dir\\src\\adaptive_index_manager.cpp.obj -c \"E:\\C++ MINI SQL ENGINE\\src\\adaptive_index_manager.cpp\"",
+  "file": "E:/C++ MINI SQL ENGINE/src/adaptive_index_manager.cpp",
+  "output": "CMakeFiles/engine.dir/src/adaptive_index_manager.cpp.obj"
+},
+{
+  "directory": "E:/C++ MINI SQL ENGINE/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe  @CMakeFiles/engine.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\engine.dir\\src\\execution_engine.cpp.obj -c \"E:\\C++ MINI SQL ENGINE\\src\\execution_engine.cpp\"",
+  "file": "E:/C++ MINI SQL ENGINE/src/execution_engine.cpp",
+  "output": "CMakeFiles/engine.dir/src/execution_engine.cpp.obj"
+},
+{
+  "directory": "E:/C++ MINI SQL ENGINE/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe  @CMakeFiles/engine.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\engine.dir\\src\\column_store.cpp.obj -c \"E:\\C++ MINI SQL ENGINE\\src\\column_store.cpp\"",
+  "file": "E:/C++ MINI SQL ENGINE/src/column_store.cpp",
+  "output": "CMakeFiles/engine.dir/src/column_store.cpp.obj"
+},
+{
+  "directory": "E:/C++ MINI SQL ENGINE/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe  @CMakeFiles/engine.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\engine.dir\\src\\lru_result_cache.cpp.obj -c \"E:\\C++ MINI SQL ENGINE\\src\\lru_result_cache.cpp\"",
+  "file": "E:/C++ MINI SQL ENGINE/src/lru_result_cache.cpp",
+  "output": "CMakeFiles/engine.dir/src/lru_result_cache.cpp.obj"
+},
+{
+  "directory": "E:/C++ MINI SQL ENGINE/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe  @CMakeFiles/engine.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\engine.dir\\src\\metrics_collector.cpp.obj -c \"E:\\C++ MINI SQL ENGINE\\src\\metrics_collector.cpp\"",
+  "file": "E:/C++ MINI SQL ENGINE/src/metrics_collector.cpp",
+  "output": "CMakeFiles/engine.dir/src/metrics_collector.cpp.obj"
+}
+]

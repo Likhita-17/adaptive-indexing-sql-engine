@@ -1,0 +1,77 @@
+Indexing enabled, ratio=0
+Indexing enabled, ratio=0
+Indexing enabled, ratio=0
+Indexing enabled, ratio=0
+Indexing enabled, ratio=0
+Indexing enabled, ratio=0
+Indexing enabled, ratio=0
+Indexing enabled, ratio=0
+Indexing enabled, ratio=0
+Indexing enabled, ratio=0
+HOT column detected: a
+Building INDEX due to workload
+Indexing enabled, ratio=0.0909091
+HOT column detected: b
+Building INDEX due to workload
+Indexing enabled, ratio=0.166667
+HOT column detected: c
+Building INDEX due to workload
+Indexing enabled, ratio=0.230769
+HOT column detected: d
+Building INDEX due to workload
+Indexing enabled, ratio=0.285714
+HOT column detected: e
+Building INDEX due to workload
+Indexing enabled, ratio=0.333333
+Thrashing detected — disabling adaptive indexing for 20 queries
+Using INDEX for column: a
+Indexing disabled, ratio=0.3125
+Using INDEX for column: b
+Indexing disabled, ratio=0.294118
+Using INDEX for column: c
+Indexing disabled, ratio=0.277778
+Using INDEX for column: d
+Indexing disabled, ratio=0.263158
+Using INDEX for column: e
+Indexing disabled, ratio=0.25
+Using INDEX for column: a
+Indexing disabled, ratio=0.238095
+Using INDEX for column: b
+Indexing disabled, ratio=0.227273
+Using INDEX for column: c
+Indexing disabled, ratio=0.217391
+Using INDEX for column: d
+Indexing disabled, ratio=0.208333
+Using INDEX for column: e
+Indexing disabled, ratio=0.2
+Using INDEX for column: a
+Indexing disabled, ratio=0.192308
+Using INDEX for column: b
+Indexing disabled, ratio=0.185185
+Using INDEX for column: c
+Indexing disabled, ratio=0.178571
+Using INDEX for column: d
+Indexing disabled, ratio=0.172414
+Using INDEX for column: e
+Indexing disabled, ratio=0.166667
+Using INDEX for column: a
+Indexing disabled, ratio=0.16129
+Using INDEX for column: b
+Indexing disabled, ratio=0.15625
+Using INDEX for column: c
+Indexing disabled, ratio=0.151515
+Using INDEX for column: d
+Indexing disabled, ratio=0.147059
+Re-enabling adaptive indexing after cooldown
+Using INDEX for column: e
+Indexing enabled, ratio=0.142857
+Using INDEX for column: a
+Indexing enabled, ratio=0.138889
+Using INDEX for column: b
+Indexing enabled, ratio=0.135135
+Using INDEX for column: c
+Indexing enabled, ratio=0.131579
+Using INDEX for column: d
+Indexing enabled, ratio=0.128205
+Using INDEX for column: e
+Indexing enabled, ratio=0.125

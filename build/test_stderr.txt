@@ -1,0 +1,79 @@
+Indexing enabled, ratio=0
+Indexing enabled, ratio=0
+HOT column detected: val
+Building INDEX due to workload
+Indexing enabled, ratio=0.333333
+Using INDEX for column: val
+Indexing enabled, ratio=0.25
+Using INDEX for column: val
+Indexing enabled, ratio=0.2
+Using INDEX for column: val
+Indexing enabled, ratio=0.166667
+Using INDEX for column: val
+Indexing enabled, ratio=0.142857
+Using INDEX for column: val
+Indexing enabled, ratio=0.125
+Using INDEX for column: val
+Indexing enabled, ratio=0.111111
+Using INDEX for column: val
+Indexing enabled, ratio=0.1
+Using INDEX for column: val
+Indexing enabled, ratio=0.0909091
+Using INDEX for column: val
+Indexing enabled, ratio=0.0833333
+Using INDEX for column: val
+Indexing enabled, ratio=0.0769231
+Using INDEX for column: val
+Indexing enabled, ratio=0.0714286
+Using INDEX for column: val
+Indexing enabled, ratio=0.0666667
+Using INDEX for column: val
+Indexing enabled, ratio=0.0625
+Using INDEX for column: val
+Indexing enabled, ratio=0.0588235
+Using INDEX for column: val
+Indexing enabled, ratio=0.0555556
+Using INDEX for column: val
+Indexing enabled, ratio=0.0526316
+Using INDEX for column: val
+Indexing enabled, ratio=0.05
+Using INDEX for column: val
+Indexing enabled, ratio=0.047619
+Using INDEX for column: val
+Indexing enabled, ratio=0.0454545
+Using INDEX for column: val
+Indexing enabled, ratio=0.0434783
+Using INDEX for column: val
+Indexing enabled, ratio=0.0416667
+Using INDEX for column: val
+Indexing enabled, ratio=0.04
+Using INDEX for column: val
+Indexing enabled, ratio=0.0384615
+Using INDEX for column: val
+Indexing enabled, ratio=0.037037
+Using INDEX for column: val
+Indexing enabled, ratio=0.0357143
+Using INDEX for column: val
+Indexing enabled, ratio=0.0344828
+Using INDEX for column: val
+Indexing enabled, ratio=0.0333333
+Using INDEX for column: val
+Indexing enabled, ratio=0.0322581
+Using INDEX for column: val
+Indexing enabled, ratio=0.03125
+Using INDEX for column: val
+Indexing enabled, ratio=0.030303
+Using INDEX for column: val
+Indexing enabled, ratio=0.0294118
+Using INDEX for column: val
+Indexing enabled, ratio=0.0285714
+Using INDEX for column: val
+Indexing enabled, ratio=0.0277778
+Using INDEX for column: val
+Indexing enabled, ratio=0.027027
+Using INDEX for column: val
+Indexing enabled, ratio=0.0263158
+Using INDEX for column: val
+Indexing enabled, ratio=0.025641
+Using INDEX for column: val
+Indexing enabled, ratio=0.025
